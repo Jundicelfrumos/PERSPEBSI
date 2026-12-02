@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visi &amp; Misi â€“ PERSPEBSI</title>
+    <meta
+      name="description"
+      content="Visi, misi, dan sejarah Perhimpunan Spesialis Bedah Saraf Indonesia (PERSPEBSI)."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="brand" aria-label="PERSPEBSI - Beranda">
+          <img src="img/logo.png" class="logo" alt="" />
+          <span class="brand__text">
+            <strong>PERSPEBSI</strong>
+            <small>Bedah Saraf Indonesia</small>
+          </span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Navigasi utama">
+          <ul class="nav__list">
+            <li>
+              <a href="index.html" class="nav__link"
+                ><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+                  <path
+                    d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                  /></svg
+                ><span>Home</span></a
+              >
+            </li>
+            <li class="has-dropdown" id="aboutMenu">
+              <button
+                type="button"
+                class="nav__link nav__drop-btn"
+                aria-expanded="false"
+                aria-controls="aboutDropdown"
+              >
+                <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 16v-4M12 8h.01" />
+                </svg>
+                <span>About</span>
+                <svg class="nav__chevron" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <ul class="dropdown" id="aboutDropdown">
+                <li><a href="visi-misi.html" class="dropdown__link" aria-current="page">Visi &amp; Misi</a></li>
+                <li><a href="history.html" class="dropdown__link">History</a></li>
+                <li><a href="struktur.html" class="dropdown__link">Struktur</a></li>
+                <li><a href="index.html#direktori" class="dropdown__link">Direktori Anggota</a></li>
+                <li><a href="index.html#tentang" class="dropdown__link">Info PERSPEBSI</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="ipds.html" class="nav__link"
+                ><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="9" cy="9" r="2" />
+                  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /></svg
+                ><span>IPDS</span></a
+              >
+            </li>
+            <li>
+              <a href="https://ins.or.id/frontend/news" class="nav__link"
+                ><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"
+                  />
+                  <path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z" /></svg
+                ><span>News</span></a
+              >
+            </li>
+
+            <li>
+              <a href="https://ins.or.id/frontend/journal" class="nav__link"
+                ><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" /></svg
+                ><span>Journal</span></a
+              >
+            </li>
+            <li class="has-dropdown" id="eventMenu">
+              <button
+                type="button"
+                class="nav__link nav__drop-btn"
+                aria-expanded="false"
+                aria-controls="eventDropdown"
+              >
+                <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <path d="M16 2v4M8 2v4M3 10h18" />
+                </svg>
+                <span>Event</span>
+                <svg class="nav__chevron" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <ul class="dropdown" id="eventDropdown">
+                <li><a href="#" class="dropdown__link">Registrasi</a></li>
+                <li><a href="#" class="dropdown__link">List Registrasi Anggota</a></li>
+                <li><a href="#" class="dropdown__link">Absensi</a></li>
+                <li><a href="#" class="dropdown__link">List Absensi</a></li>
+              </ul>
+            </li>
+          </ul>
+          <a
+            href="login.html"
+            class="btn btn--primary nav__cta"
+            ><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+              <path d="m10 17 5-5-5-5" />
+              <path d="M15 12H3" /></svg
+            ><span>Login</span></a
+          >
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Buka menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================= JUDUL HALAMAN ================= -->
+      <section class="page-hero" aria-labelledby="h-page">
+        <div class="container">
+          <span class="eyebrow">About</span>
+          <h1 id="h-page">Visi &amp; Misi</h1>
+          <p>
+            Arah dan tujuan Indonesian Society of Neurosurgery, serta sejarah
+            singkat pelayanan bedah saraf di Indonesia.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= VISI & MISI ================= -->
+      <section class="vm" aria-label="Visi dan misi">
+        <div class="container vm__grid">
+          <article class="vm__card vm__card--vision">
+            <div class="vm__media" aria-hidden="true">
+              <div class="vm__img" id="vmImg"></div>
+            </div>
+            <h2>Vision</h2>
+            <p>
+              To be able to be guardian of the scientific aspects of, and to
+              control the service deliverances of neurosurgical needs of
+              Indonesian communities and its regional areas.
+            </p>
+          </article>
+
+          <article class="vm__card">
+            <h2>Mission</h2>
+            <ol class="vm__list">
+              <li>
+                To train Neurosurgical Specialists who have integrities and
+                comply with the Pancasila (Five Principles) and applicable
+                professional and scientific ethics.
+              </li>
+              <li>
+                To train creative and innovative neurosurgical specialists who
+                have abilities in developing neurosurgical science.
+              </li>
+              <li>
+                To train Neurosurgical Specialists who have abilities to
+                deliver health services in Indonesian neurosurgical fields.
+              </li>
+              <li>
+                To administer fundamental and comprehensive Neurosurgical
+                education that will support continuing educations.
+              </li>
+              <li>
+                To exercise objective weights in administering continuing
+                educations
+              </li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+      <div class="container footer__bottom">
+        <p>
+          &copy; <span id="year">2026</span> PERSPEBSI. Seluruh hak cipta
+          dilindungi. <a href="index.html">Kembali ke beranda</a>
+        </p>
+        <p>
+          Informasi di situs ini bersifat umum dan bukan pengganti konsultasi
+          medis.
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+  </body>
+</html>

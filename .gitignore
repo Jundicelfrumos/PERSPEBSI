@@ -1,0 +1,15 @@
+# Tooling & internal
+.snapgent/
+
+# Arsip / backup lokal (tidak untuk repo)
+_backup_lama/
+_redesain/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/

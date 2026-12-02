@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PERSPEBSI</title>
+    <link rel="icon" type="image/png" href="img/logo.png" />
+    <meta
+      name="description"
+      content="Peta dan infografik sebaran dokter spesialis bedah saraf per kota di Indonesia."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.datatables.net/1.13.8/css/dataTables.dataTables.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="brand" aria-label="PERSPEBSI - Beranda">
+          <img src="img/logo.png" class="logo" alt="" />
+          <span class="brand__text">
+            <strong>PERSPEBSI</strong>
+            <small>Bedah Saraf Indonesia</small>
+          </span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Navigasi utama">
+          <ul class="nav__list">
+            <li>
+              <a href="index.html" class="nav__link"
+                ><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+                  <path
+                    d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                  /></svg
+                ><span>Home</span></a
+              >
+            </li>
+            <li class="has-dropdown" id="aboutMenu">
+              <button
+                type="button"
+                class="nav__link nav__drop-btn"
+                aria-expanded="false"
+                aria-controls="aboutDropdown"
+              >
+                <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 16v-4M12 8h.01" />
+                </svg>
+                <span>About</span>
+                <svg class="nav__chevron" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <ul class="dropdown" id="aboutDropdown">
+                <li><a href="visi-misi.html" class="dropdown__link">Visi &amp; Misi</a></li>
+                <li><a href="history.html" class="dropdown__link">History</a></li>
+                <li><a href="struktur.html" class="dropdown__link">Struktur</a></li>
+                <li><a href="index.html#direktori" class="dropdown__link">Direktori Anggota</a></li>
+                <li><a href="info-perspebsi.html" class="dropdown__link" aria-current="page">Info PERSPEBSI</a></li>
+              </ul>
+            </li>
+            <li>
+              <a href="ipds.html" class="nav__link"
+                ><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <circle cx="9" cy="9" r="2" />
+                  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /></svg
+                ><span>IPDS</span></a
+              >
+            </li>
+            <li>
+              <a href="https://ins.or.id/frontend/news" class="nav__link"
+                ><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"
+                  />
+                  <path d="M18 14h-8M15 18h-5M10 6h8v4h-8V6Z" /></svg
+                ><span>News</span></a
+              >
+            </li>
+            <li>
+              <a href="https://ins.or.id/frontend/sponsor" class="nav__link"
+                ><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"
+                  /></svg
+                ><span>Sponsor</span></a
+              >
+            </li>
+            <li>
+              <a href="https://ins.or.id/frontend/journal" class="nav__link"
+                ><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" /></svg
+                ><span>Journal</span></a
+              >
+            </li>
+            <li class="has-dropdown" id="eventMenu">
+              <button
+                type="button"
+                class="nav__link nav__drop-btn"
+                aria-expanded="false"
+                aria-controls="eventDropdown"
+              >
+                <svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <path d="M16 2v4M8 2v4M3 10h18" />
+                </svg>
+                <span>Event</span>
+                <svg class="nav__chevron" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <ul class="dropdown" id="eventDropdown">
+                <li><a href="#" class="dropdown__link">Registrasi</a></li>
+                <li><a href="#" class="dropdown__link">List Registrasi Anggota</a></li>
+                <li><a href="#" class="dropdown__link">Absensi</a></li>
+                <li><a href="#" class="dropdown__link">List Absensi</a></li>
+              </ul>
+            </li>
+          </ul>
+          <a
+            href="login.html"
+            class="btn btn--primary nav__cta"
+            ><svg class="nav__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+              <path d="m10 17 5-5-5-5" />
+              <path d="M15 12H3" /></svg
+            ><span>Login</span></a
+          >
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Buka menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================= JUDUL HALAMAN ================= -->
+      <section class="page-hero" aria-labelledby="h-page">
+        <div class="container">
+          <span class="eyebrow">About</span>
+          <h1 id="h-page">Info PERSPEBSI</h1>
+          <p>
+            Peta dan infografik sebaran dokter spesialis bedah saraf di
+            Indonesia.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= PETA ================= -->
+      <section class="info" aria-labelledby="h-peta">
+        <div class="container">
+          <p class="info__dummy" role="note">
+            Data pada halaman ini masih data contoh (dummy) dan akan diganti
+            dengan data resmi.
+          </p>
+
+          <h2 class="info__title" id="h-peta">Data Sebaran SpBS Per Kota/Kabupaten</h2>
+          <div class="info__mapgrid">
+            <div class="info__map" id="infoMap" role="region" aria-label="Peta sebaran SpBS"></div>
+          </div>
+          <div class="info__panel">
+            <table class="info__table">
+              <thead>
+                <tr><th scope="col">Nama RS</th><th scope="col">Nama SpBS</th></tr>
+              </thead>
+              <tbody id="mapRows">
+                <tr><td colspan="2" class="info__hint">Klik penanda pada peta untuk melihat daftar RS dan SpBS di kota tersebut.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= RINGKASAN ================= -->
+      <section class="info info--alt" aria-labelledby="h-ringkas">
+        <div class="container">
+          <h2 class="info__title" id="h-ringkas">Ringkasan Sebaran</h2>
+          <div class="info__stats" id="infoStats"></div>
+        </div>
+      </section>
+
+      <!-- ================= INFOGRAFIK ================= -->
+      <section class="info" aria-labelledby="h-grafik">
+        <div class="container">
+          <h2 class="info__title" id="h-grafik">Infografik Sebaran Anggota</h2>
+          <div class="info__charts">
+            <article class="chart">
+              <h3>Sebaran per Provinsi</h3>
+              <div class="bars" id="chartProvinsi"></div>
+            </article>
+            <article class="chart">
+              <h3>Sebaran per Kota</h3>
+              <div class="bars" id="chartKota"></div>
+            </article>
+            <article class="chart">
+              <h3>Proporsi per Wilayah</h3>
+              <div class="donut-wrap">
+                <div class="donut" id="donut" role="img" aria-label="Diagram proporsi anggota per wilayah"></div>
+                <ul class="legend" id="donutLegend"></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TABEL CABANG ================= -->
+      <section class="info info--alt" aria-labelledby="h-cabang">
+        <div class="container">
+          <div class="org__wrap org__wrap--dt">
+            <h2 class="org__caption">List Kota / Kabupaten per Cabang Perspebsi</h2>
+            <table class="org__table org__table--dt" id="cabangTable">
+              <thead>
+                <tr>
+                  <th scope="col">No.</th>
+                  <th scope="col">Wilayah Perspebsi</th>
+                  <th scope="col">Cabang Perspebsi</th>
+                  <th scope="col">Cabang IDI</th>
+                  <th scope="col">Ketua Cabang Perspebsi</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- social section moved to index.html -->
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+      <div class="container footer__bottom">
+        <p>
+          &copy; <span id="year">2026</span> PERSPEBSI. Seluruh hak cipta
+          dilindungi. <a href="index.html">Kembali ke beranda</a>
+        </p>
+        <p>
+          Informasi di situs ini bersifat umum dan bukan pengganti konsultasi
+          medis.
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.8/js/dataTables.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/info.js"></script>
+  </body>
+</html>

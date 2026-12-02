@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f294a"/>
+      <stop offset="1" stop-color="#173f70"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#glow)"/>
+
+  <g stroke="#7dd3fc" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 150H1200M0 300H1200M0 450H1200M0 600H1200M0 750H1200"/>
+    <path d="M150 0V900M300 0V900M450 0V900M600 0V900M750 0V900M900 0V900M1050 0V900"/>
+  </g>
+
+  <!-- Otak -->
+  <g fill="none" stroke="#7dd3fc" stroke-opacity="0.7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M420 560c-90-12-150-75-138-150-62-38-75-125-25-188 12-88 100-138 188-112 50-62 162-69 219-6 88-12 156 50 150 131 56 44 62 131 6 181 6 75-62 138-138 131-50 50-150 56-206 12-19 4-38 2-56 1z"/>
+    <path d="M460 360c38-38 88-31 119 6 31-38 94-31 119 12"/>
+    <path d="M340 440c31-31 81-25 106 12 25-44 94-38 112 6"/>
+    <path d="M520 500c25-31 75-31 100 0 31-31 88-19 100 25"/>
+    <path d="M400 520c31-19 69-6 81 25"/>
+    <path d="M560 250c-12 38 12 69 44 75"/>
+    <path d="M620 610c12-38 50-56 88-44"/>
+    <path d="M540 590c-6 62 6 112 25 162"/>
+  </g>
+
+  <!-- Jaringan saraf -->
+  <g stroke="#7dd3fc" stroke-opacity="0.4" stroke-width="2" fill="none">
+    <path d="M880 140L960 230L910 320L1010 410"/>
+    <path d="M960 230L1070 195"/>
+    <path d="M910 320L810 380L860 490"/>
+    <path d="M1010 410L1090 500L1030 610"/>
+    <path d="M860 490L1030 610"/>
+    <path d="M150 200L220 130L310 170"/>
+    <path d="M220 130L250 70"/>
+    <path d="M130 640L210 700L180 790"/>
+  </g>
+  <g fill="#7dd3fc" fill-opacity="0.85">
+    <circle cx="880" cy="140" r="7"/><circle cx="960" cy="230" r="9"/>
+    <circle cx="910" cy="320" r="7"/><circle cx="1010" cy="410" r="10"/>
+    <circle cx="1070" cy="195" r="6"/><circle cx="810" cy="380" r="6"/>
+    <circle cx="860" cy="490" r="8"/><circle cx="1090" cy="500" r="6"/>
+    <circle cx="1030" cy="610" r="8"/>
+    <circle cx="150" cy="200" r="6"/><circle cx="220" cy="130" r="8"/>
+    <circle cx="310" cy="170" r="6"/><circle cx="250" cy="70" r="5"/>
+    <circle cx="130" cy="640" r="6"/><circle cx="210" cy="700" r="8"/>
+    <circle cx="180" cy="790" r="6"/>
+  </g>
+
+  <!-- Garis denyut -->
+  <path d="M0 820H300l26-60 36 110 36-150 36 96 26-34H1200" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Salib medis -->
+  <g fill="#7dd3fc" fill-opacity="0.14">
+    <rect x="1040" y="70" width="24" height="72" rx="4"/>
+    <rect x="1016" y="94" width="72" height="24" rx="4"/>
+  </g>
+</svg>
